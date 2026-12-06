@@ -1,0 +1,253 @@
+C CP-01 | 80, 50, 1500 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=130.0000000000
+beta_kg_s=573.8281250000
+tiempo_s=675.1596526467
+velocidad_m_s=2.2224424779
+velocidad_km_h=8.0007929204
+distancia_m=1500.0000000000
+error_m_s=0.0002202557
+iteraciones=9
+terminal_m_s=2.2224424779
+
+C CP-02 | 60, 30, 1000 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=90.0000000000
+beta_kg_s=397.2656250000
+tiempo_s=450.1819513228
+velocidad_m_s=2.2224424779
+velocidad_km_h=8.0007929204
+distancia_m=1000.0000000000
+error_m_s=0.0002202557
+iteraciones=9
+terminal_m_s=2.2224424779
+
+C CP-03 | 100, 70, 2000 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=170.0000000000
+beta_kg_s=750.3906250000
+tiempo_s=900.1373539706
+velocidad_m_s=2.2224424779
+velocidad_km_h=8.0007929204
+distancia_m=2000.0000000000
+error_m_s=0.0002202557
+iteraciones=9
+terminal_m_s=2.2224424779
+
+C CP-04 | 80, 0, 1500 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=80.0000000000
+beta_kg_s=353.1250000000
+tiempo_s=675.1596526467
+velocidad_m_s=2.2224424779
+velocidad_km_h=8.0007929204
+distancia_m=1500.0000000000
+error_m_s=0.0002202557
+iteraciones=9
+terminal_m_s=2.2224424779
+
+C CP-05 | -80, 50, 1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+
+C CP-06 | 80, -50, 1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+
+C CP-07 | 80, 50, 0 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+
+C CP-08 | 80, 50, -1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+
+C CP-09 | texto, 50, 1500 | exit=1
+Masa del paracaidista (kg):
+estado=ENTRADA_INVALIDA
+
+C CP-10 | 80, 50, 0.1 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=SIN_SOLUCION
+
+C CP-11 | 80, 50, 0.25169 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=130.0000000000
+beta_kg_s=0.0000000000
+tiempo_s=0.2265236102
+velocidad_m_s=2.2221966160
+velocidad_km_h=7.9999078175
+distancia_m=0.2516900000
+error_m_s=0.0000256063
+iteraciones=0
+terminal_m_s=NA
+
+C CP-12 | 80, 50, 1 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=130.0000000000
+beta_kg_s=533.2031250000
+tiempo_s=0.6445766092
+velocidad_m_s=2.2217340360
+velocidad_km_h=7.9982425294
+distancia_m=1.0000000000
+error_m_s=0.0004881863
+iteraciones=9
+terminal_m_s=2.3917714286
+
+FORTRAN CP-01 | 80, 50, 1500 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=          130.0000000000
+beta_kg_s=          573.8281250000
+tiempo_s=          675.1596526467
+velocidad_m_s=            2.2224424779
+velocidad_km_h=            8.0007929204
+distancia_m=         1500.0000000000
+error_m_s=            0.0002202557
+iteraciones=9
+terminal_m_s=            2.2224424779
+
+FORTRAN CP-02 | 60, 30, 1000 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=           90.0000000000
+beta_kg_s=          397.2656250000
+tiempo_s=          450.1819513228
+velocidad_m_s=            2.2224424779
+velocidad_km_h=            8.0007929204
+distancia_m=         1000.0000000000
+error_m_s=            0.0002202557
+iteraciones=9
+terminal_m_s=            2.2224424779
+
+FORTRAN CP-03 | 100, 70, 2000 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=          170.0000000000
+beta_kg_s=          750.3906250000
+tiempo_s=          900.1373539706
+velocidad_m_s=            2.2224424779
+velocidad_km_h=            8.0007929204
+distancia_m=         2000.0000000000
+error_m_s=            0.0002202557
+iteraciones=9
+terminal_m_s=            2.2224424779
+
+FORTRAN CP-04 | 80, 0, 1500 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=           80.0000000000
+beta_kg_s=          353.1250000000
+tiempo_s=          675.1596526467
+velocidad_m_s=            2.2224424779
+velocidad_km_h=            8.0007929204
+distancia_m=         1500.0000000000
+error_m_s=            0.0002202557
+iteraciones=9
+terminal_m_s=            2.2224424779
+
+FORTRAN CP-05 | -80, 50, 1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+STOP 1
+
+FORTRAN CP-06 | 80, -50, 1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+STOP 1
+
+FORTRAN CP-07 | 80, 50, 0 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+STOP 1
+
+FORTRAN CP-08 | 80, 50, -1500 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=ENTRADA_INVALIDA
+STOP 1
+
+FORTRAN CP-09 | texto, 50, 1500 | exit=1
+Masa del paracaidista (kg):
+estado=ENTRADA_INVALIDA
+STOP 1
+
+FORTRAN CP-10 | 80, 50, 0.1 | exit=1
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=SIN_SOLUCION
+STOP 1
+
+FORTRAN CP-11 | 80, 50, 0.25169 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=          130.0000000000
+beta_kg_s=            0.0000000000
+tiempo_s=            0.2265236102
+velocidad_m_s=            2.2221966160
+velocidad_km_h=            7.9999078175
+distancia_m=            0.2516900000
+error_m_s=            0.0000256063
+iteraciones=0
+terminal_m_s=NA
+
+FORTRAN CP-12 | 80, 50, 1 | exit=0
+Masa del paracaidista (kg):
+Masa del equipamiento (kg):
+Altura del salto (m):
+estado=OK
+masa_kg=          130.0000000000
+beta_kg_s=          533.2031250000
+tiempo_s=            0.6445766092
+velocidad_m_s=            2.2217340360
+velocidad_km_h=            7.9982425294
+distancia_m=            1.0000000000
+error_m_s=            0.0004881863
+iteraciones=9
+terminal_m_s=            2.3917714286
