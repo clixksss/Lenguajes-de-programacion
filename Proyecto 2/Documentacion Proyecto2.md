@@ -5,7 +5,7 @@ lang: es
 geometry: margin=2.5cm
 ---
 
-**Integrantes:** Gabriel Solano Salazar - 2025077266, **Docente:** Jorge A. Vargas Calvo
+**Integrantes:** Gabriel Solano Salazar - 2025077266, Juan Diego Abarca Rodríguez - 2021547026, **Docente:** Jorge A. Vargas Calvo
 
 # 1. Descripción
 
