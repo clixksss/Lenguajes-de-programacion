@@ -98,16 +98,22 @@ y análogamente para $x$ con $dx/dt = v$.
 
 # 5. Verificación y resultados
 
-Caso del profesor (80 kg, 50 kg, 1500 m):
+**Ejecuciones realizadas (7 de diciembre de 2026), con las entradas 80, 50 y 1500:**
+
+| Versión | Dónde se ejecutó | Resultado |
+|---|---|---|
+| Haskell (`Paracaidas.hs`) | OneCompiler (compilador de Haskell en línea) | $\beta=573{,}885010$, $T=675{,}2265$ s, 8,000000 km/h |
+| Scheme (`paracaidas.scm`) | JDoodle, compilador de Guile en línea | $\beta=573{,}885010$, $T=675{,}2265$ s, 8,000000 km/h |
+
+Ambas salidas son idénticas a los `salida_ejemplo.txt` del repositorio, incluida la tabla que compara RK4 con la solución exacta (coinciden en todas las filas mostradas).
+
+Caso del profesor (80 kg, 50 kg, 1500 m), comparado con otras fuentes:
 
 | Fuente | $\beta$ (kg/s) | $T$ (s) | Velocidad (km/h) |
 |---|---|---|---|
-| Haskell / Scheme (salidas de ejemplo) | 573,885010 | 675,2265 | 8,000000 |
-| Port en Python del algoritmo | 573,885010 | 675,2265 | 8,000000 |
+| Haskell / Scheme | 573,885010 | 675,2265 | 8,000000 |
 | Forma cerrada (Lambert $W_0$) | 573,885000 | 675,2265 | 8,000000 |
 | Proyecto 1 (C/Fortran) | 573,828125 | 675,1597 | 8,000793 |
-
-Otros casos con el port en Python: (60, 30, 1000) → $\beta=397{,}305$, $T=450{,}2266$ s; (100, 70, 2000) → $\beta=750{,}465$, $T=900{,}2266$ s; (80, 0, 1500) → $\beta=353{,}160$.
 
 **Diferencia respecto al Proyecto 1.** Los resultados difieren en la quinta cifra porque el Proyecto 1 detiene la bisección cuando $|v-v^\ast|\le 0{,}001$ m/s (9 iteraciones, error de 0,00022 m/s), mientras que estas versiones bisecan hasta una tolerancia relativa de $10^{-6}$ sobre $\beta$. El valor más preciso coincide con $\beta\approx W/v^\ast = 573{,}885$, como predice la velocidad límite. Ambas respuestas son consistentes con el requisito de "aproximadamente 8 km/h".
 
