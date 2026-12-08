@@ -5,7 +5,7 @@ lang: es
 geometry: margin=2.5cm
 ---
 
-**Integrantes:** Gabriel Solano Salazar - 2025077266, Juan Diego Abarca Rodríguez - 2021547926, Daniela Suarez Quiros - 2015093751 **Docente:** Jorge A. Vargas Calvo
+**Integrantes:** Gabriel Solano Salazar - 2025077266, Juan Diego Abarca Rodríguez - 2021547926, Daniela Suarez Quiros - 2015093751, Kendall Sanabria Velasquez - 2025102262 **Docente:** Jorge A. Vargas Calvo
 
 # 1. Descripción
 
