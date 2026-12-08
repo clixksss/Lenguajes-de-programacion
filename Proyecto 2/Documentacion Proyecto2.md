@@ -20,16 +20,16 @@ Características del estilo funcional usado: toda la lógica es pura (en Haskell
 | Asistente de programación | Claude (Anthropic), modelo Sonnet 5.5 |
 | Condición de uso | Versión gratuita (plan Free), sin suscripción |
 | Costo en colones | 0 colones (no hubo cobro) |
-| Desglose de tokens | COMPLETAR: el plan gratuito no muestra tokens por mensaje |
+| Desglose de tokens | No aplica: plan gratuito, la plataforma no muestra desglose de tokens; costo ₡0 |
 | Otros asistentes | ninguno |
 
 Justificación: se usó un único asistente para mantener consistencia de diseño entre las dos versiones. 
 
 # 3. Prompt
 
-Necesito resolver un proyecto universitario (curso Lenguajes de Programación, paradigma
-funcional) y quiero DOS programas independientes: uno en Haskell (GHC, solo la biblioteca
-estándar, sin paquetes externos) y otro en Scheme (GNU Guile 3).
+Necesito resolver un proyecto de Lenguajes y quiero DOS programas independientes: uno en Haskell (GHC, solo la biblioteca
+estándar, sin paquetes externos) y otro en Scheme (GNU Guile 3). Te voy a pasar la base de diseño y como hicimos los otros
+programas, con base en eso realiza un programa en esos dos lenguajes.
 
 PROBLEMA: caída amortiguada de un paracaidista. Peso combinado W = (m_paracaidista +
 m_equipo)·g, con g = 9.81 m/s². La resistencia del aire es R = βv. El modelo es:
@@ -67,6 +67,8 @@ REQUISITOS:
 
 Entrégame los dos archivos completos, las instrucciones para compilar/ejecutar cada uno
 y la salida esperada para 80, 50, 1500.
+
+Nota: No aplica: plan gratuito, la plataforma no muestra desglose de tokens; costo ₡0
 
 # 4. La función matemática que describen los programas
 
@@ -113,7 +115,7 @@ Caso del profesor (80 kg, 50 kg, 1500 m), comparado con otras fuentes:
 |---|---|---|---|
 | Haskell / Scheme | 573,885010 | 675,2265 | 8,000000 |
 | Forma cerrada (Lambert $W_0$) | 573,885000 | 675,2265 | 8,000000 |
-| Proyecto 1 (C/Fortran) | 573,828125 | 675,1597 | 8,000793 |
+| Proyecto 1 (C/Pascal/Fortran) | 573,828125 | 675,1597 | 8,000793 |
 
 **Diferencia respecto al Proyecto 1.** Los resultados difieren en la quinta cifra porque el Proyecto 1 detiene la bisección cuando $|v-v^\ast|\le 0{,}001$ m/s (9 iteraciones, error de 0,00022 m/s), mientras que estas versiones bisecan hasta una tolerancia relativa de $10^{-6}$ sobre $\beta$. El valor más preciso coincide con $\beta\approx W/v^\ast = 573{,}885$, como predice la velocidad límite. Ambas respuestas son consistentes con el requisito de "aproximadamente 8 km/h".
 

@@ -1,7 +1,7 @@
 IC4700 — CAÍDA AMORTIGUADA DE UN PARACAIDISTA
 Proyecto programado: paradigma imperativo/procedimental
 
-1. Leer 01_Documentacion/Informe_Final.pdf. Completar nombres y docente.
+1. Leer 01_Documentacion/Informe_Final.pdf y Documentacion Proyecto1.pdf (nota técnica y prompts).
 2. Revisar los ocho diagramas Nassi-Shneiderman y el pseudocódigo en 02_Diseno.
 3. Compilar cada versión desde su directorio (no se requieren bibliotecas de terceros):
    C:       gcc -std=c11 -O2 -Wall -Wextra -Wpedantic caida_amortiguada.c -lm -o caida_c
@@ -22,10 +22,9 @@ Proyecto programado: paradigma imperativo/procedimental
 6. Consultar 05_Investigacion para resultados y gráficas experimentales.
 
 ESTADO REAL DE VERIFICACIÓN
-C y FORTRAN: compilados y 12/12 pruebas funcionales satisfactorias por lenguaje;
-cinco pasos de integración por lenguaje probados contra la solución analítica.
-Pascal: código fuente desarrollado y revisado, sin compilación ni ejecución en este entorno
-porque Free Pascal no está instalado. Antes de entregar se debe probar con FPC.
+C, Pascal y FORTRAN: compilados con GCC 13.3, Free Pascal 3.2.2 y GNU Fortran 13.3;
+12/12 pruebas funcionales satisfactorias por lenguaje (36/36), con los mismos valores.
+C y FORTRAN: cinco pasos de integración probados contra la solución analítica.
 
 DECISIONES DE DISEÑO
 Gravedad 9.81 m/s², paso nominal 0.01 s con límite de estabilidad, tolerancia 0.001 m/s,

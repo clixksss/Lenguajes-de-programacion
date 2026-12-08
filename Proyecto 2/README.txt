@@ -6,8 +6,7 @@ Estructura
   Haskell/salida_ejemplo.txt       Salida para 80, 50, 1500
   Scheme/paracaidas.scm            Version Scheme
   Scheme/salida_ejemplo.txt        Salida para 80, 50, 1500
-  Documentacion/Documentacion_Proyecto2.pdf   Nota tecnica, prompts y funcion matematica
-  Documentacion/Documentacion_Proyecto2.md    Fuente editable de la documentacion
+
 
 Ejecucion (no se requieren bibliotecas de terceros)
   Haskell: ghc -O2 Paracaidas.hs -o paracaidas   (o: runghc Paracaidas.hs)
@@ -21,4 +20,3 @@ Estado real de verificacion
   Haskell: ejecutado en OneCompiler con 80, 50, 1500; resultado igual a salida_ejemplo.txt.
   Scheme: ejecutado en el compilador de Guile de JDoodle con 80, 50, 1500; resultado
   igual a salida_ejemplo.txt.
-  Solo se probo el caso del profesor en estas versiones.
